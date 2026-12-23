@@ -20,7 +20,14 @@ Networking: TCP/IP, DNS, HTTP/HTTPS
 Operating Systems: Windows, Linux
 Security Tools: Currently developing hands-on experience
 📂 Cybersecurity Projects
-Coming soon! I am currently building practical cybersecurity projects to demonstrate my technical skills.
+**1. Network Traffic Analysis Using Wireshark**
+Description: Captured and analysed network traffic using Wireshark on a Windows Ethernet interface.
+
+Tools: Wireshark, Npcap, Windows.
+
+Skills: Network Traffic Analysis, TCP, TLS, DNS.
+
+Project: View Wireshark Network Traffic Analysis
 
 🎯 Career Objective
 Seeking an entry-level opportunity in cybersecurity where I can apply my academic knowledge, develop practical skills, and contribute to protecting digital environments.
